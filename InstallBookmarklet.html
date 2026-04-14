@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!-- saved from url=(0083)https://gist.githack.com/zmansbr/ccce8694ace017cfafed0fac902405df/raw/bookmark.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Athletic.net Fetcher — Install Bookmarklet</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 60px auto; padding: 0 20px; color: #333; }
+    h1 { font-size: 22px; margin-bottom: 8px; }
+    .subtitle { color: #777; margin-bottom: 40px; }
+    .drag-box { background: #f5f5f5; border: 2px dashed #ccc; border-radius: 8px; padding: 30px; text-align: center; margin-bottom: 40px; }
+    .drag-box p { margin: 0 0 16px 0; color: #555; font-size: 14px; }
+    .bookmarklet-link { display: inline-block; padding: 12px 24px; background: #4472C4; color: #fff; border-radius: 6px; text-decoration: none; font-size: 15px; font-weight: bold; cursor: grab; }
+    .bookmarklet-link:hover { background: #3560b0; }
+    .steps { counter-reset: steps; }
+    .step { display: flex; gap: 16px; margin-bottom: 20px; align-items: flex-start; }
+    .step-num { background: #4472C4; color: #fff; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0; font-size: 14px; }
+    .step-text { padding-top: 4px; font-size: 14px; line-height: 1.5; }
+    .note { background: #fff8e1; border-left: 4px solid #ffc107; padding: 12px 16px; border-radius: 4px; font-size: 13px; color: #555; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <h1>Athletic.net Fetcher</h1>
+  <p class="subtitle">One-click data fetcher for your Track &amp; Field Predictor spreadsheet</p>
+
+  <div class="drag-box">
+    <p>Drag this button to your bookmarks bar:</p>
+    <a class="bookmarklet-link" href="javascript:(function(){fetch(&#39;https://gist.githubusercontent.com/zmansbr/5565c2ce6c71a14776ef4546a9304db4/raw/fetch.js?v=&#39;+Date.now()).then(r=&gt;r.text()).then(code=&gt;eval(code)).catch(e=&gt;alert(&#39;Error: &#39;+e));})();">⚡ Fetch Athletic.net</a>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text">Make sure your bookmarks bar is visible. In Chrome: <strong>View → Always Show Bookmarks Bar</strong> or press <strong>Cmd+Shift+B</strong> (Mac) / <strong>Ctrl+Shift+B</strong> (Windows).</div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text">Drag the blue button above to your bookmarks bar and drop it there.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text">Navigate to <strong>athletic.net</strong> — your team page or a section rankings page.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-text">Click the bookmarklet. A dialog will appear — select what to fetch, confirm your home team, and paste the result into your spreadsheet's <strong>Paste</strong> sheet.</div>
+    </div>
+  </div>
+
+  <div class="note">
+    <strong>Note:</strong> This bookmarklet only works on athletic.net. It uses your existing login session — no passwords or tokens required.
+  </div>
+
+</body></html>
